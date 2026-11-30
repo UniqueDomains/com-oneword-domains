@@ -4,9 +4,9 @@
 
 1,000 real .com one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [26,238 names on .com](https://unique.domains/tld/com); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [26,205 names on .com](https://unique.domains/tld/com); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-3,543 one-word .com names are free to register today, from $7.20 the first year at Name.com. Renewal there $22.65, three times the first year. 29,272 .com sales in the last 12 months, median $898.
+3,545 one-word .com names are free to register today, from $7.20 the first year at Name.com. Renewal there $22.65, three times the first year. 29,263 .com sales in the last 12 months, median $898.
 
 Live page: [unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=top_tld_page)
 
@@ -30,28 +30,28 @@ Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kagg
 
 The first 20 rows of the file, in the file's order.
 
-| domain             | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ------------------ | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| chants.com         | resell    | —              | —             | high           | low    | 6      |
-| thymuses.com       | available | —              | —             | high           | low    | 8      |
-| accumulatio.com    | available | $12.99         | $17.99        | high           | low    | 11     |
-| lento.com          | resell    | —              | —             | high           | low    | 5      |
-| soars.com          | resell    | —              | —             | high           | low    | 5      |
-| alternatim.com     | available | —              | —             | high           | low    | 10     |
-| rapierlike.com     | available | $19.99         | $19.99        | high           | high   | 10     |
-| guayabo.com        | resell    | —              | —             | high           | low    | 7      |
-| troubling.com      | resell    | —              | —             | high           | low    | 9      |
-| quatern.com        | resell    | —              | —             | high           | low    | 7      |
-| fille.com          | resell    | —              | —             | high           | low    | 5      |
-| lukewarm.com       | resell    | —              | —             | high           | low    | 8      |
-| peephole.com       | resell    | —              | —             | high           | low    | 8      |
-| supercruise.com    | resell    | —              | —             | high           | low    | 11     |
-| highhandedness.com | available | $19.99         | $19.99        | high           | high   | 15     |
-| necromanceress.com | available | $9.08          | $10.18        | high           | high   | 14     |
-| cangaceira.com     | available | $11.38         | —             | high           | low    | 10     |
-| scythelike.com     | available | $19.99         | $19.99        | high           | high   | 10     |
-| achy.com           | resell    | $57,385        | $19.99        | high           | low    | 4      |
-| eulogizers.com     | available | —              | —             | high           | low    | 10     |
+| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
+| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| chants.com      | resell    | —              | —             | high           | low    | 6      |
+| thymuses.com    | available | —              | —             | high           | low    | 8      |
+| accumulatio.com | available | $12.99         | $17.99        | high           | low    | 11     |
+| lento.com       | resell    | —              | —             | high           | low    | 5      |
+| soars.com       | resell    | —              | —             | high           | low    | 5      |
+| alternatim.com  | available | —              | —             | high           | low    | 10     |
+| rapierlike.com  | available | $19.99         | $19.99        | high           | high   | 10     |
+| guayabo.com     | resell    | —              | —             | high           | low    | 7      |
+| sharper.com     | resell    | —              | —             | high           | low    | 7      |
+| liberate.com    | resell    | —              | —             | high           | low    | 8      |
+| troubling.com   | resell    | —              | —             | high           | low    | 9      |
+| prizer.com      | resell    | —              | —             | high           | low    | 6      |
+| reception.com   | resell    | —              | —             | high           | low    | 9      |
+| quatern.com     | resell    | —              | —             | high           | low    | 7      |
+| fille.com       | resell    | —              | —             | high           | low    | 5      |
+| sizzle.com      | resell    | —              | —             | high           | low    | 6      |
+| possession.com  | resell    | —              | —             | high           | low    | 10     |
+| lukewarm.com    | resell    | —              | —             | high           | low    | 8      |
+| peephole.com    | resell    | —              | —             | high           | low    | 8      |
+| supercruise.com | resell    | —              | —             | high           | low    | 11     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 3,568 names in the live list today.
+- The files hold 1,000 rows of the 6,301 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
