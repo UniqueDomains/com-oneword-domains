@@ -4,9 +4,9 @@
 
 1,000 real .com one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [30,953 names on .com](https://unique.domains/tld/com); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [32,523 names on .com](https://unique.domains/tld/com); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-3,508 one-word .com names are free to register today, from $7.20 the first year at Name.com. Renewal there $22.65, three times the first year. 29,258 .com sales in the last 12 months, median $898.
+3,849 one-word .com names are free to register today, from $7.20 the first year at Name.com. Renewal there $22.65, three times the first year. 29,252 .com sales in the last 12 months, median $898.
 
 Live page: [unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=top_tld_page)
 
@@ -36,10 +36,12 @@ The first 20 rows of the file, in the file's order.
 | thymuses.com    | available | —              | —             | high           | low    | 8      |
 | dholki.com      | resell    | —              | —             | high           | low    | 6      |
 | accumulatio.com | available | $12.99         | $17.99        | high           | low    | 11     |
+| presbyte.com    | resell    | —              | —             | high           | low    | 8      |
 | lento.com       | resell    | —              | —             | high           | low    | 5      |
 | soars.com       | resell    | —              | —             | high           | low    | 5      |
 | brusher.com     | resell    | —              | —             | high           | low    | 7      |
 | alternatim.com  | available | —              | —             | high           | low    | 10     |
+| hectolitre.com  | resell    | —              | —             | high           | low    | 10     |
 | rapierlike.com  | available | $19.99         | $19.99        | high           | high   | 10     |
 | guayabo.com     | resell    | —              | —             | high           | low    | 7      |
 | sharper.com     | resell    | —              | —             | high           | low    | 7      |
@@ -50,8 +52,6 @@ The first 20 rows of the file, in the file's order.
 | quatern.com     | resell    | —              | —             | high           | low    | 7      |
 | fille.com       | resell    | —              | —             | high           | low    | 5      |
 | sizzle.com      | resell    | —              | —             | high           | low    | 6      |
-| fimbriome.com   | available | $9.08          | $10.18        | high           | low    | 9      |
-| possession.com  | resell    | —              | —             | high           | low    | 10     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 7,295 names in the live list today.
+- The files hold 1,000 rows of the 8,333 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
