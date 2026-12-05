@@ -1,18 +1,26 @@
-# Available .COM One-Word Domains
+# 4,549 Available One-Word .com Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=top_home).
+4,549 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 29,204 .com sales in the last 12 months, median $898.
 
-1,000 real .com one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [34,992 names on .com](https://unique.domains/tld/com); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 4,549 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
 
-4,434 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 29,221 .com sales in the last 12 months, median $898.
+**How many one-word .com domains are still available?**
 
-Live page: [unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=top_tld_page)
+4,549 of the 35,536 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .com domain cost?**
+
+Spaceship is the cheapest first year today at $9.08, and renews at $10.18.
+
+**What do .com domains sell for?**
+
+29,204 .com sales in the last 12 months, median $898.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [com.csv](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv), 1,000 rows
 - [com.json](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/com-oneword-do
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| chants.com      | resell    | —              | —             | high           | low    | 6      |
-| thymuses.com    | available | —              | —             | high           | low    | 8      |
-| dholki.com      | resell    | —              | —             | high           | low    | 6      |
-| accumulatio.com | available | $12.99         | $17.99        | high           | low    | 11     |
-| presbyte.com    | resell    | —              | —             | high           | low    | 8      |
-| lento.com       | resell    | —              | —             | high           | low    | 5      |
-| soars.com       | resell    | —              | —             | high           | low    | 5      |
-| brusher.com     | resell    | —              | —             | high           | low    | 7      |
-| hornpipe.com    | resell    | —              | —             | high           | low    | 9      |
-| alternatim.com  | available | —              | —             | high           | low    | 10     |
-| hectolitre.com  | resell    | —              | —             | high           | low    | 10     |
-| rapierlike.com  | available | $19.99         | $19.99        | high           | high   | 10     |
-| guayabo.com     | resell    | —              | —             | high           | low    | 7      |
-| sharper.com     | resell    | —              | —             | high           | low    | 7      |
-| liberate.com    | resell    | —              | —             | high           | low    | 8      |
-| troubling.com   | resell    | —              | —             | high           | low    | 9      |
-| prizer.com      | resell    | —              | —             | high           | low    | 6      |
-| reception.com   | resell    | —              | —             | high           | low    | 9      |
-| quatern.com     | resell    | —              | —             | high           | low    | 7      |
-| fille.com       | resell    | —              | —             | high           | low    | 5      |
+| domain             | status    | purchase_price | renewal_price | demand | length |
+| ------------------ | --------- | -------------- | ------------- | ------ | ------ |
+| abiliments.com     | available | $12.99         | $19.99        | low    | 10     |
+| abiyuch.com        | available | $9.08          | $10.18        | low    | 7      |
+| ablesplain.com     | available | $9.08          | $10.18        | low    | 10     |
+| abolitionise.com   | available | $11.38         | —             | low    | 12     |
+| abolitionize.com   | available | $11.38         | —             | low    | 12     |
+| absolutizable.com  | available | $12.99         | $17.99        | low    | 13     |
+| absolutizing.com   | available | $12.99         | $17.99        | low    | 12     |
+| absorbing.com      | resell    | —              | —             | low    | 9      |
+| absorbs.com        | resell    | —              | —             | low    | 7      |
+| abthain.com        | available | $9.08          | $10.18        | low    | 7      |
+| accumulatio.com    | available | $12.99         | $17.99        | low    | 11     |
+| achy.com           | resell    | $57,385        | $19.99        | low    | 4      |
+| acidobacterial.com | available | $12.99         | $17.99        | low    | 14     |
+| acidolysis.com     | available | $11.38         | $19.99        | low    | 10     |
+| acidotoxicity.com  | available | $9.08          | $10.18        | high   | 13     |
+| acinetiform.com    | available | $12.99         | $17.99        | low    | 11     |
+| acth.com           | resell    | —              | —             | low    | 4      |
+| activewear.com     | resell    | —              | —             | low    | 10     |
+| actrice.com        | resell    | —              | —             | low    | 7      |
+| adaptable.com      | resell    | —              | —             | low    | 9      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 9,883 names in the live list today.
+- The files hold 1,000 rows of the 11,049 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
