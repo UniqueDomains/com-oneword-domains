@@ -1,14 +1,14 @@
-# 4,549 Available One-Word .com Domains
+# 5,194 Available One-Word .com Domains
 
-4,549 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 29,204 .com sales in the last 12 months, median $898.
+5,194 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 29,842 .com sales in the last 12 months, median $936.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 4,549 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
+**[See all 5,194 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
 
 **How many one-word .com domains are still available?**
 
-4,549 of the 35,536 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+5,194 of the 36,820 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .com domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $9.08, and renews at $10.18.
 
 **What do .com domains sell for?**
 
-29,204 .com sales in the last 12 months, median $898.
+29,842 .com sales in the last 12 months, median $936.
 
 ## Download
 
@@ -44,22 +44,22 @@ The first 20 names of the file in alphabetical order.
 | abiyuch.com        | available | $9.08          | $10.18        | low    | 7      |
 | ablesplain.com     | available | $9.08          | $10.18        | low    | 10     |
 | abolitionise.com   | available | $11.38         | —             | low    | 12     |
-| abolitionize.com   | available | $11.38         | —             | low    | 12     |
-| absolutizable.com  | available | $12.99         | $17.99        | low    | 13     |
 | absolutizing.com   | available | $12.99         | $17.99        | low    | 12     |
 | absorbing.com      | resell    | —              | —             | low    | 9      |
 | absorbs.com        | resell    | —              | —             | low    | 7      |
 | abthain.com        | available | $9.08          | $10.18        | low    | 7      |
 | accumulatio.com    | available | $12.99         | $17.99        | low    | 11     |
+| acenaphthene.com   | available | $12.08         | $19.98        | low    | 12     |
 | achy.com           | resell    | $57,385        | $19.99        | low    | 4      |
+| acicula.com        | resell    | —              | —             | low    | 7      |
 | acidobacterial.com | available | $12.99         | $17.99        | low    | 14     |
 | acidolysis.com     | available | $11.38         | $19.99        | low    | 10     |
 | acidotoxicity.com  | available | $9.08          | $10.18        | high   | 13     |
 | acinetiform.com    | available | $12.99         | $17.99        | low    | 11     |
-| acth.com           | resell    | —              | —             | low    | 4      |
 | activewear.com     | resell    | —              | —             | low    | 10     |
 | actrice.com        | resell    | —              | —             | low    | 7      |
 | adaptable.com      | resell    | —              | —             | low    | 9      |
+| adenotomy.com      | available | $11.38         | $10.88        | high   | 9      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 11,049 names in the live list today.
+- The files hold 1,000 rows of the 12,346 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=related_tld_page)
