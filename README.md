@@ -1,14 +1,14 @@
-# 23,384 Available One-Word .com Domains
+# 24,638 Available One-Word .com Domains
 
-23,384 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 30,818 .com sales in the last 12 months, median $1,008.
+24,638 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 30,813 .com sales in the last 12 months, median $1,009.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 23,384 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
+**[See all 24,638 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (106,074 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,891)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
 
 **How many one-word .com domains are still available?**
 
-23,384 of the 71,260 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+24,638 of the 73,310 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .com domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $9.08, and renews at $10.18.
 
 **What do .com domains sell for?**
 
-30,818 .com sales in the last 12 months, median $1,008.
+30,813 .com sales in the last 12 months, median $1,009.
 
 ## Download
 
