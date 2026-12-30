@@ -1,14 +1,14 @@
-# 25,489 Available One-Word .com Domains
+# 27,911 Available One-Word .com Domains
 
-25,489 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 30,926 .com sales in the last 12 months, median $1,009.
+27,911 one-word .com names are free to register today. Cheapest first year $9.08 at Spaceship, renewal $10.18 there. 30,865 .com sales in the last 12 months, median $1,009.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 25,489 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (109,414 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
+**[See all 27,911 names at unique.domains/tld/com](https://unique.domains/tld/com?utm_source=github&utm_medium=referral&utm_campaign=repo_com_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/com-oneword-domains/raw/main/com.json) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/com-oneword-domains/stargazers)
 
 **How many one-word .com domains are still available?**
 
-25,489 of the 75,106 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+27,911 of the 78,619 .com names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .com domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $9.08, and renews at $10.18.
 
 **What do .com domains sell for?**
 
-30,926 .com sales in the last 12 months, median $1,009.
+30,865 .com sales in the last 12 months, median $1,009.
 
 ## Download
 
@@ -40,11 +40,9 @@ The first 20 names of the file in alphabetical order.
 
 | domain            | status    | purchase_price | renewal_price | demand | length |
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abaka.com         | resell    | —              | —             | medium | 5      |
 | abiliments.com    | available | $12.99         | $19.99        | low    | 10     |
 | abiyuch.com       | available | $9.08          | $10.18        | low    | 7      |
 | absolutizing.com  | available | $12.99         | $17.99        | low    | 12     |
-| absorbable.com    | resell    | $7,469.25      | $17.99        | low    | 10     |
 | abthain.com       | available | $9.08          | $10.18        | low    | 7      |
 | acclamate.com     | available | $11.38         | —             | low    | 9      |
 | accumulatio.com   | available | $9.08          | $10.18        | low    | 11     |
@@ -60,6 +58,8 @@ The first 20 names of the file in alphabetical order.
 | acutance.com      | resell    | —              | —             | low    | 8      |
 | adducer.com       | resell    | —              | —             | low    | 7      |
 | adenotomy.com     | available | $19.99         | $19.99        | low    | 9      |
+| adipohormone.com  | available | $11.38         | —             | low    | 12     |
+| adlibbed.com      | resell    | —              | —             | low    | 9      |
 
 ## What is in the data
 
